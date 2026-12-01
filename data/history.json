@@ -4108,5 +4108,11 @@
     "price": 559.99,
     "currency": "USD",
     "timestamp": "2026-11-27T15:57:47+00:00"
+  },
+  {
+    "retailer_id": "serp-martexplore-com",
+    "price": 413.28,
+    "currency": "USD",
+    "timestamp": "2026-12-01T13:41:18+00:00"
   }
 ]
