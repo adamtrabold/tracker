@@ -4144,5 +4144,11 @@
     "price": 559.99,
     "currency": "USD",
     "timestamp": "2026-12-11T13:13:04+00:00"
+  },
+  {
+    "retailer_id": "qvc",
+    "price": 559.99,
+    "currency": "USD",
+    "timestamp": "2026-12-12T09:03:46+00:00"
   }
 ]
