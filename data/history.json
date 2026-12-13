@@ -4162,5 +4162,17 @@
     "price": 413.28,
     "currency": "USD",
     "timestamp": "2026-12-13T03:45:35+00:00"
+  },
+  {
+    "retailer_id": "qvc",
+    "price": 559.99,
+    "currency": "USD",
+    "timestamp": "2026-12-13T20:45:25+00:00"
+  },
+  {
+    "retailer_id": "serp-martexplore-com",
+    "price": 413.28,
+    "currency": "USD",
+    "timestamp": "2026-12-13T20:47:42+00:00"
   }
 ]
